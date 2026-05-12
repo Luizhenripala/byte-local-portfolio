@@ -1,48 +1,38 @@
-# 🚀 Byte Local
+# 🌐 Byte Local
 
-Especialista em criação de sites modernos para empresas locais.
+Official main website and digital portfolio of Byte Local.
 
-## 📍 Sobre
-Desenvolvo sites profissionais focados em:
-- Presença digital
-- Conversão via WhatsApp
-- SEO local
-- Design responsivo
-- Experiência do usuário
+Focused on creating modern websites, digital presence and customer conversion solutions for local businesses and growing companies.
 
-Atuo com empresas de diversos segmentos como:
-- Barbearias
-- Clínicas
-- Restaurantes
-- Óticas
-- Comércios locais
+## 🚀 Live Project
+[View Website](https://byte-local-flow.base44.app)
 
 ---
 
-# 💻 Projetos
+## 📍 About
+This is the main website and official digital portfolio of Byte Local.
 
-## Barbearia GC Style
-Site premium para barbearia com integração WhatsApp e SEO local.
+Developed to represent the brand professionally and showcase modern web solutions for local businesses, including:
+- Professional websites
+- Landing pages
+- WhatsApp conversion
+- Local SEO
+- Responsive design
+- Premium user experience
 
-## Ipanema Vision
-Site moderno para ótica focado em captação de clientes.
-
-## Módulo Transporte
-Landing page corporativa para empresa de logística e transporte.
+The project was built with a strong focus on modern visuals, authority and lead generation.
 
 ---
 
-# 🛠️ Tecnologias
+## 🛠️ Technologies
 - HTML
 - CSS
 - JavaScript
 - Responsive Web Design
-- SEO
 - UI/UX
+- SEO Optimization
 
 ---
 
-# 📲 Contato
-Instagram: @byte.local_
-
-📍 Itupeva/SP
+## 🎯 Objective
+Create a strong and professional digital presence capable of presenting Byte Local as a modern web design and digital solutions brand focused on helping local businesses grow online.
